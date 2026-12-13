@@ -44,4 +44,4 @@ oder baue LEGO-Technic-Modelle.
   Both apps are distributed through my own Flatpak repository: [flatpak.rueegger.dev](https://flatpak.rueegger.dev)
 
 - **GuideOS Linux** ([@GuideOS](https://github.com/GuideOS)) - lightweight Linux distribution
-- **Compresso AG** ([@Compresso-AG](https://github.com/Compresso-AG)) - Web-Experience Team
+- **Compresso AG** ([@Compresso-AG](https://github.com/Compresso-AG)) - Senior Digital Expert
