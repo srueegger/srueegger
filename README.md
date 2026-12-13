@@ -39,7 +39,7 @@ oder baue LEGO-Technic-Modelle.
 ## Projects & Contributions
 
 - **Boot Mate** - autostart manager for GNOME, written in Rust ([Repository](https://github.com/srueegger/bootmate))
-- **Cargo** - dual-pane file transfer tool for GNOME, written in Rust ([Repository](https://github.com/srueegger/me.rueegger.cargo))
+- **Cargo** - dual-pane file transfer tool for Linux and Mac OS, written in Rust ([Repository](https://github.com/srueegger/me.rueegger.cargo))
 
   Both apps are distributed through my own Flatpak repository: [flatpak.rueegger.dev](https://flatpak.rueegger.dev)
 
